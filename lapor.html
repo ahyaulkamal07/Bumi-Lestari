@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lapor Masalah - Bumi Lestari Surabaya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Lapor Masalah Lingkungan</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="artikel.html">Artikel</a>
+  <a href="komunitas.html">Komunitas</a>
+  <a href="peta.html">Peta Sampah</a>
+  <a href="lapor.html">Lapor Masalah</a>
+  <a href="tentang.html">Tentang Kami</a>
+</nav>
+
+<div class="container">
+  <h2 style="text-align:center; margin-bottom:30px;">Laporkan Masalah Lingkungan di Sekitar Anda 🧾</h2>
+
+  <form class="lapor-form" onsubmit="alert('Terima kasih! Laporan Anda telah kami terima.'); return false;">
+    <label>Nama Lengkap:</label>
+    <input type="text" required placeholder="Masukkan nama Anda">
+
+    <label>Lokasi Kejadian:</label>
+    <input type="text" required placeholder="Contoh: Jl. Diponegoro No. 23, Surabaya">
+
+    <label>Jenis Masalah:</label>
+    <select required>
+      <option value="">Pilih jenis masalah</option>
+      <option>Sampah menumpuk</option>
+      <option>Pohon tumbang</option>
+      <option>Pencemaran air</option>
+      <option>Kebakaran lahan</option>
+      <option>Lainnya</option>
+    </select>
+
+    <label>Deskripsi Masalah:</label>
+    <textarea rows="5" required placeholder="Ceritakan masalah secara singkat..."></textarea>
+
+    <button type="submit">Kirim Laporan</button>
+  </form>
+</div>
+
+<footer>
+  &copy; 2025 Bumi Lestari Surabaya — Suara Anda penting untuk perubahan 🌿
+</footer>
+
+</body>
+</html>
